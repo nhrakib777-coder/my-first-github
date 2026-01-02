@@ -1,0 +1,12 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  --primary: #12ff32;
+}
+
+body{
+  background-color: rgba(205, 25, 255, 0.3);
+}

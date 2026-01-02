@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+h2 {
+  text-decoration: underline solid teal;
+}
+.blog {
+  background-color: pink;
+  text-align: justify;
+  border: 50px solid teal;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+}
+
+input[type='password'] {
+  color: blue;
+}
+#second-blog {
+  background-color: bisque;
+  /* display: none; */
+  /* visibility: hidden;
+   */
+}
+#minima{
+  color: red;
+  border: 4px solid black;
+  width: 50px;
+  height: 200px;
+  display: block;
+}
